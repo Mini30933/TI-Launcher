@@ -61,4 +61,4 @@ systems you do not own or administer.
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE).
